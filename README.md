@@ -42,7 +42,7 @@ High-resolution screenshot tool for Foundry Mari's Node Graph. Captures large no
 
 MIT License
 
-Copyright (c) 2025
+Copyright (c) John Chedeville 2026
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
